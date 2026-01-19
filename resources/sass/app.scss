@@ -6,12 +6,14 @@
 
 // Bootstrap
 @import 'bootstrap/scss/bootstrap';
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
 
 
 .card {
     width: 300px;
     margin: 20px auto;
-    padding: 15px;
     border-radius: 8px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
